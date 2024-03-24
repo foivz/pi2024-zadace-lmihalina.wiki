@@ -21,6 +21,11 @@ S obzirom na opisane probleme i očekivanja korisnika, predlaže se izrada novog
 
 ### &emsp;  1.3. Definicije, akronimi i skraćenice
 
+* **Računalni operater** - u ovom dokumentu se odnosi na zaposlenike kolodvora zadužene za bilo kakav rad na računalu
+* **Vozni park** - parkiralište na kojem se nalaze svi autobusu u vlasništvu kolodvora
+* **Vozna linija** - autobusna stajališta odnosno putanje kroz koje autobusi prolaze i zaustavljaju se radi prijevoza, ukrcavanja i iskrcavanja putnika 
+* **Vozni red** - Raspored koji govori kada i na kojim autobusnim stajalištima će se zaustaviti autobusi radi ukrcavanja i iskrcavanja putnika 
+
 ### &emsp;   1.4. Reference
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. 
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
@@ -31,7 +36,7 @@ U **poglavlju 2** Bus Station Manager stavljamo u kontekst i opisujemo interakci
 
 U **poglavlju 3** definiramo funkcionalne zahtjeve za Bus Station Manager na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
 
-
+U **poglavlju 4** definiramo nefunkcionalne zahtjeve za Bus Station Manager koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture te odabira implementacijskih tehnologija i pristupa.
 
 U **poglavlju 5** vizualiziramo način interakcije korisnika s Bus Station Manager-om na način da skiciramo grafičko korisničko sučelje.
 
@@ -134,13 +139,17 @@ Budući da se radi o više korisničkih uloga, biti će potrebna prijava u susta
 
 ### &emsp; 3.1. Dinamika realizacije zahtjeva 
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi s najvećim prioritetom: To uključuje: 
-FZ1 - Sustav će omogućiti pristup samo autentificiranim korisnicima
-FZ2 - Sustav će omogućiti ručni unos podataka o voznom parku,  autobusnim stanicama,voznim linijama i voznom redu
-FZ3 - Sustav će omogućiti uređivanje unesenih podataka
-FZ 4 - Sustav će omogućiti prikaz unesenih podataka 
-FZ5 - Sustav će omogućiti izradu izvještaja s odabranim podacima 
+* **FZ-1** Sustav će omogućiti pristup samo autentificiranim korisnicima 
+* **FZ-2** - Sustav će omogućiti ručni unos podataka o voznom parku,  autobusnim stanicama, voznim linijama i voznom redu 
+* **FZ-3** - Sustav će omogućiti uređivanje unesenih podataka 
+* **FZ-4** - Sustav će omogućiti prikaz unesenih podataka  
+* **FZ-5** - Sustav će omogućiti izradu izvještaja s odabranim podacima  
 
 U narednim verzijama planirana je realizacija ostalih zahtjeva:
+* **FZ-6** - Sustav će omogućiti praćenje posljednje lokacije autobusa
+* **FZ-7** - Sustav će omogućiti praćenje putnika koji ulaze i izlaze iz autobusa
+* **FZ-8** - Sustav će pratiti statističke podatke
+* **FZ-9** - Sustav će omogućiti prikazivanje praćenih statističkih podataka.
 
 # 4. NEFUNCKIONALNI ZAHTJEVI
 
@@ -150,3 +159,16 @@ NZ-3 Sustav će koristiti plavu paletu boja. (radi konzistentnosti s brendiranje
 NZ-4 Sustav će samo računalnim operatorima i menadžerima omogućiti pristup.
 NZ-5 Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
 NZ-6 Sustav će biti dostupan 24 sata na dan 365 dana u godini. 
+
+# 5. SKICE ZASLONA
+### &emsp;  5.1 Skica zaslona za prijavu u sustav
+
+### &emsp;  5.2 Skica zaslona za prikaz voznog parka
+
+### &emsp;  5.3 Skica zaslona za prikaz voznih linija
+
+### &emsp;  5.4 Skica zaslona za prikaz detalja vozne linije 1
+
+### &emsp;  5.5 Skica zaslona za uređivanje voznih linija
+
+### &emsp;  5.6 Skica zaslona za prikaz svih provedenih vožnji 
