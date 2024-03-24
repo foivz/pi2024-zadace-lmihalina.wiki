@@ -11,6 +11,8 @@
 
 Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za softver namijenjen upravljanjem gradskim prijeovozom putnika.  Specifikacija zathjeva je izrađena na temelju inicijalnih korisničkih zathjeva dostavljenih od strane zaposlenika Autobosnog kolodvora Varaždin. Ciljana skupina specifikacije zahtjeva su projekt menadžeri koji će biti zaduženi za upravljanje dinamikom izrade rješenja, dizajneri i programeri koji trebaju osmisliti i implementirati softversko rješenje te testeri koji će provjeriti ispunjava li rješenje postavljene zahtjeve. Osim kao podloga za daljnji razvoj, svrha dokumenta uključuje i ugovor između naručitelja(zaposlenika Autobusnog kolodvora Varaždin) i izvođača(odabranog poduzeća), pa ciljana skupina obuhvaća i naručitelje.
 
+Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 830-1998 Recommended Practice for Software Requirements Specifications.
+ 
  ### &emsp;  1.2. Opseg
 
 Gradskim prijevozom putuje velik broj putnika različitih dobnih skupina. Često je tim putnicima putovanje autobusom jedini način kako doći do njihova odredišta. Iz tog razloga ključno je da  kvaliteta usluge Autobusnog kolodvora Varaždin dostiže vrlo visoku razinu. Jedan od ključnih faktora koji utječu na kvalitetu usluge je vođenje poslovanja samog autobusnog kolodvora. Zaposlenici trenutno provode cijelo poslovanje  „na papiru“, no budući da to za sobom donosi niz nedostataka i problema, željeli bi digitalizirati poslovanje i prijeći na za to posebno namijenjen softver. Najočitiji problemi su: dugotrajnost i monotonost vođenja poslovanja odnosno unosa podataka, nedostatak izvještaja o poslovanju, pristupanje podacima moguće je samo u uredu u kojem se nalaze papiri s podacima, stvaranje gužve radi kupovine karata i nemogućnost putnika da pregledno vide vozni red. 
@@ -20,8 +22,18 @@ S obzirom na opisane probleme i očekivanja korisnika, predlaže se izrada novog
 ### &emsp;  1.3. Definicije, akronimi i skraćenice
 
 ### &emsp;   1.4. Reference
+1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. 
+[Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
+2. Dokument opisa problemske domene 
 
 ### &emsp;  1.5. Struktura dokumenta
+U **poglavlju 2** Bus Station Manager stavljamo u kontekst i opisujemo interakciju s korisnicima, ali i drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nakon toga, na sažet način opisujemo osnovne funkcije koje će Bus Station Manager obavljati, karakteristike korisnika koji će koristiti softver te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+
+U **poglavlju 3** definiramo funkcionalne zahtjeve za Bus Station Manager na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
+
+
+
+U **poglavlju 5** vizualiziramo način interakcije korisnika s Bus Station Manager-om na način da skiciramo grafičko korisničko sučelje.
 
 ## 2. OPĆENITI OPIS
 ### &emsp;  2.1. Perspektiva proizvoda
