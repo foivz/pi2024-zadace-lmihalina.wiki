@@ -102,13 +102,21 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 | Identifikator | FZ-5 |
 |-|-|
+| Zahtjev | Sustav će omogućiti pretraživanje, filtriranje i sortiranje unesenih podataka |   |
+| Obrazloženje | Zbog velike količine podataka koja će se s vremenom još više povećavati, zaposlenicima je potrebna mogućnost da pretraže, filtriraju i sortiraju podatke po željenim kriterijima radi lakše snalažljivosti među podacima. |
+| Način provjere | Poredak prikaza podataka se mijenja ovisno o unesenim kriterijima. |
+| Prioritet | 4 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-6 |
+|-|-|
 | Zahtjev | Sustav će omogućiti izradu izvještaja s odabranim podacima   |
 | Obrazloženje | S obzirom da zaposlenici često raspravljaju o linijama i voznom redu autobusa,  sustav treba nuditi mogućnost odabira željenih podataka koje će promatrati te izrade izvještaja s odabranim podacima u pdf formatu. |
 | Način provjere | Generiran je pdf dokument sa željenim podacima. |
 | Prioritet | 3 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
-| Identifikator | FZ-6 |
+| Identifikator | FZ-7 |
 |-|-|
 | Zahtjev | Sustav će omogućiti praćenje posljednje lokacije autobusa   |
 | Obrazloženje | Radi sigurnosnih i logističkih razloga zaposlenici moraju u svakom trenutku znati gdje se nalazi koji autobus. Preciznost lociranja treba biti razini stanice, odnosno sustav treba pratiti i zapisivati u kojem se trenutku na kojoj autobusnoj stanici nalazio pojedini autobus. |
@@ -116,7 +124,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Prioritet | 5 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
-| Identifikator | FZ-7 |
+| Identifikator | FZ-8 |
 |-|-|
 | Zahtjev | Sustav će omogućiti praćenje putnika koji ulaze i izlaze iz autobusa |
 | Obrazloženje | Radi izbjegavanja gužvi, prodaja karata će se vršiti na kiosku prije same vožnje autobusom te će se kupljenje karte moći skenirati na skeneru u autobusima. Skener će skenirati kartu i evidentirati putnika u autobusu putem komunikacije sa sustavom te zapisivanjem evidentiranih podataka u njegovu bazu podataka. Putnik će kartu ponovo skenirati prilikom izlaza iz autobusa kako bi se evidentirao izlazak. Time će se pratiti koji su putnici putovali kojim autobusom, koliko ih je bilo ukupno te koliko ih je bilo u svakom određenom trenutku vožnje.  |
@@ -124,7 +132,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Prioritet | 5 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
-| Identifikator | FZ-8 |
+| Identifikator | FZ-9 |
 |-|-|
 | Zahtjev | Sustav će pratiti statističke podatke |
 | Obrazloženje | Osim prethodno unesenih podataka od strane zaposlenika sustav treba na temelju prethodno praćenih podataka o lokacijama autobusa te ukrcavanju i iskrcavanju putnika  sam generirati statističke podatke u svrhu praćenja i poboljšanja poslovanja kolodvora. Navedeni podaci trebaju uključivati: vozne linije sa najvećim i najmanjim zakašnjenjima, linije s najvećim brojem putnika, prosječno kašnjenje autobusa u odnosu na vozni red, prosječna iskorištenost kapaciteta autobusa i najčešće i najmanje korištene stanice od strane putnika. Sustav treba podatke pratiti svaki radni dan za svaku obavljenu vožnju na svakoj voznoj liniji.   |
@@ -132,7 +140,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Prioritet | 4 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
-| Identifikator | FZ-9 |
+| Identifikator | FZ-10 |
 |-|-|
 | Zahtjev | Sustav će omogućiti prikazivanje praćenih statističkih podataka. |
 | Obrazloženje | Sve podatke koje je sustav unio u bazu podataka treba na organiziran način prikazati zaposlenicima. Sustav će prikazivati generirane podatke pomoću izvještaja u pdf formatu.   |
@@ -146,13 +154,14 @@ U inicijalnoj verziji softvera biti će realizirani samo zahtjevi s najvećim pr
 * **FZ-2** - Sustav će omogućiti ručni unos podataka o voznom parku,  autobusnim stanicama, voznim linijama i voznom redu 
 * **FZ-3** - Sustav će omogućiti uređivanje unesenih podataka 
 * **FZ-4** - Sustav će omogućiti prikaz unesenih podataka  
-* **FZ-5** - Sustav će omogućiti izradu izvještaja s odabranim podacima  
+* **FZ-6** - Sustav će omogućiti izradu izvještaja s odabranim podacima  
 
 U narednim verzijama planirana je realizacija ostalih zahtjeva:
-* **FZ-6** - Sustav će omogućiti praćenje posljednje lokacije autobusa
-* **FZ-7** - Sustav će omogućiti praćenje putnika koji ulaze i izlaze iz autobusa
-* **FZ-8** - Sustav će pratiti statističke podatke
-* **FZ-9** - Sustav će omogućiti prikazivanje praćenih statističkih podataka.
+* **FZ-5** - Sustav će omogućiti pretraživanje, filtriranje i sortiranje unesenih podataka
+* **FZ-7** - Sustav će omogućiti praćenje posljednje lokacije autobusa
+* **FZ-8** - Sustav će omogućiti praćenje putnika koji ulaze i izlaze iz autobusa
+* **FZ-9** - Sustav će pratiti statističke podatke
+* **FZ-10** - Sustav će omogućiti prikazivanje praćenih statističkih podataka.
 
 # 4. NEFUNCKIONALNI ZAHTJEVI
 ### &emsp; 4.1 Izgled softvera
