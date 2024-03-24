@@ -9,7 +9,7 @@
  ## 1. UVOD 
  ### &emsp;  1.1. Svrha  
 
-Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za softver namijenjen upravljanjem gradskim prijeovozom putnika.  Specifikacija zathjeva je izrađena na temelju inicijalnih korisničkih zathjeva dostavljenih od strane zaposlenika Autobosnog kolodvora Varaždin. Ciljana skupina specifikacije zahtjeva su projekt menadžeri koji će biti zaduženi za upravljanje dinamikom izrade rješenja, dizajneri i programeri koji trebaju osmisliti i implementirati softversko rješenje te testeri koji će provjeriti ispunjava li rješenje postavljene zahtjeve. Osim kao podloga za daljnji razvoj, svrha dokumenta uključuje i ugovor između naručitelja(zaposlenika Autobusnog kolodvora Varaždin) i izvođača(odabranog poduzeća), pa ciljana skupina obuhvaća i naručitelje.
+Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za softver namijenjen upravljanjem gradskim prijevozom putnika.  Specifikacija zahtjeva je izrađena na temelju inicijalnih korisničkih zahtjeva dostavljenih od strane zaposlenika Autobusnog kolodvora Varaždin. Ciljana skupina specifikacije zahtjeva su projekt menadžeri koji će biti zaduženi za upravljanje dinamikom izrade rješenja, dizajneri i programeri koji trebaju osmisliti i implementirati softversko rješenje te testeri koji će provjeriti ispunjava li rješenje postavljene zahtjeve. Osim kao podloga za daljnji razvoj, svrha dokumenta uključuje i ugovor između naručitelja(zaposlenika Autobusnog kolodvora Varaždin) i izvođača(odabranog poduzeća), pa ciljana skupina obuhvaća i naručitelje.
 
 Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 830-1998 Recommended Practice for Software Requirements Specifications.
  
@@ -17,7 +17,7 @@ Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 8
 
 Gradskim prijevozom putuje velik broj putnika različitih dobnih skupina. Često je tim putnicima putovanje autobusom jedini način kako doći do njihova odredišta. Iz tog razloga ključno je da  kvaliteta usluge Autobusnog kolodvora Varaždin dostiže vrlo visoku razinu. Jedan od ključnih faktora koji utječu na kvalitetu usluge je vođenje poslovanja samog autobusnog kolodvora. Zaposlenici trenutno provode cijelo poslovanje  „na papiru“, no budući da to za sobom donosi niz nedostataka i problema, željeli bi digitalizirati poslovanje i prijeći na za to posebno namijenjen softver. Najočitiji problemi su: dugotrajnost i monotonost vođenja poslovanja odnosno unosa podataka, nedostatak izvještaja o poslovanju, pristupanje podacima moguće je samo u uredu u kojem se nalaze papiri s podacima, stvaranje gužve radi kupovine karata i nemogućnost putnika da pregledno vide vozni red. 
 
-S obzirom na opisane probleme i očekivanja korisnika, predlaže se izrada novog softverskog rješenja nazvanog Bus Station Supervisor, koje bi zamijenilo postojeće vođenje poslovanja „na papiru“. Potrebno je naglasiti da softver obuhvaća isključivo vođenje poslovanja od strane zaposlenika Autobusnog kolodvora Varaždin, odnosno softver nije predviđen za uporabu od strane putnika, primjerice za prijavu putnika ni kupovinu karata. 
+S obzirom na opisane probleme i očekivanja korisnika, predlaže se izrada novog softverskog rješenja nazvanog Sustav upravljanja gradskim prijevozom putnika, koje bi zamijenilo postojeće vođenje poslovanja „na papiru“. Potrebno je naglasiti da softver obuhvaća isključivo vođenje poslovanja od strane zaposlenika Autobusnog kolodvora Varaždin, odnosno softver nije predviđen za uporabu od strane putnika, primjerice za prijavu putnika ni kupovinu karata. 
 
 ### &emsp;  1.3. Definicije, akronimi i skraćenice
 
@@ -32,20 +32,20 @@ S obzirom na opisane probleme i očekivanja korisnika, predlaže se izrada novog
 2. Dokument opisa problemske domene 
 
 ### &emsp;  1.5. Struktura dokumenta
-U **poglavlju 2** Bus Station Manager stavljamo u kontekst i opisujemo interakciju s korisnicima, ali i drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nakon toga, na sažet način opisujemo osnovne funkcije koje će Bus Station Manager obavljati, karakteristike korisnika koji će koristiti softver te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+U **poglavlju 2** Sustav upravljanja gradskim prijevozom putnika stavljamo u kontekst i opisujemo interakciju s korisnicima, ali i drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Nakon toga, na sažet način opisujemo osnovne funkcije koje će Sustav upravljanja gradskim prijevozom putnika obavljati, karakteristike korisnika koji će koristiti softver te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
 
-U **poglavlju 3** definiramo funkcionalne zahtjeve za Bus Station Manager na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
+U **poglavlju 3** definiramo funkcionalne zahtjeve za Sustav upravljanja gradskim prijevozom putnika  na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
 
-U **poglavlju 4** definiramo nefunkcionalne zahtjeve za Bus Station Manager koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture te odabira implementacijskih tehnologija i pristupa.
+U **poglavlju 4** definiramo nefunkcionalne zahtjeve za Sustav upravljanja gradskim prijevozom putnika koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture te odabira implementacijskih tehnologija i pristupa.
 
-U **poglavlju 5** vizualiziramo način interakcije korisnika s Bus Station Manager-om na način da skiciramo grafičko korisničko sučelje.
+U **poglavlju 5** vizualiziramo način interakcije korisnika s Sustav upravljanja gradskim prijevozom putnika-om na način da skiciramo grafičko korisničko sučelje.
 
 ## 2. OPĆENITI OPIS
 ### &emsp;  2.1. Perspektiva proizvoda
-Bus Station Supervisor je zamišljen kao samostalno softversko rješenje koje će zamijeniti postojeći sustav vođenja poslovanja autobusnog kolodvora „na papiru“. Softversko rješenje biti će samostalni novoizrađeni sustav koji bi trebao sadržavati klijentsku aplikaciju koja će se izvoditi na računalu i zaposlenika. Softver će biti u interakciji s poslužiteljem u kolodvoru na kojem će se nalaziti DBMS sa svim relevantnim podacima za upravljanje. Izravna interakcija sa drugim sustavima koji nisu sastavni dio Evaluation Manager-a nije predviđena. Nadalje, Bus Station Supervisor nema potrebu za  izravnim korištenjem hardverskih ili komunikacijskih tehnologija. Predviđeno je da bilo kakva uporaba takvih resursa bude odrađena od strane operacijskog sustava ili “runtime” okruženja.
+Sustav upravljanja gradskim prijevozom putnika je zamišljen kao samostalno softversko rješenje koje će zamijeniti postojeći sustav vođenja poslovanja autobusnog kolodvora „na papiru“. Softversko rješenje biti će samostalni novoizrađeni sustav koji bi trebao sadržavati klijentsku aplikaciju koja će se izvoditi na računalu zaposlenika. Softver će biti u interakciji s poslužiteljem u kolodvoru na kojem će se nalaziti DBMS sa svim relevantnim podacima za upravljanje. Izravna interakcija sa drugim sustavima koji nisu sastavni dio Sustav upravljanja gradskim prijevozom putnika-a nije predviđena. Nadalje, Sustav upravljanja gradskim prijevozom putnika nema potrebu za izravnim korištenjem hardverskih ili komunikacijskih tehnologija. Predviđeno je da bilo kakva uporaba takvih resursa bude odrađena od strane operacijskog sustava ili “runtime” okruženja.
 
 ### &emsp;  2.2. Funkcije proizvoda
-Budući korisnici softverskog rješenja Bus station Supervisor očekuju od softvera slijedeće mogućnosti:
+Budući korisnici softverskog rješenja Sustav upravljanja gradskim prijevozom putnika očekuju od softvera slijedeće mogućnosti:
 
 * Prijavu zaposlenika u sustav
 * unos vozila u vozni park, autobusnih stanica, voznih linija i voznih redova
@@ -55,13 +55,13 @@ Budući korisnici softverskog rješenja Bus station Supervisor očekuju od softv
 * na temelju praćenih podataka generirati i prikazati statističke podatke
 
 ### &emsp;  2.3. Karakteristike korisnika
-Korisnici koji će koristiti softversko rješenje Bus Station supervisor su menadžer  računalni operateri.  S obzirom da postoje dvije vrste korisnika, možemo reći i da postoje dvije vrste korisničkih uloga: menadžer i računalni operater. Računalni operater će biti zadužen za vođenje poslovanja kolodvora te će imati mogućnosti prijave u sustav, unos podataka, prikaz izvješća, praćenje posljednje lokacije autobusa i evidentiranje ukrcavanja i iskrcavanja putnika. Menadžer će imati zadatak nadgledati vođenje poslovanja od strane računalnih operatera te će imati sve mogućnosti koje imaju zaposlenici uz dodatnu mogućnost kreiranja, brisanja te uređivanja korisničkih računa i prava pristupa.   Zaposlenici i menadžer  posjeduju srednju razinu računalne i tehničke pismenosti.  
+Korisnici koji će koristiti softversko rješenje Sustav upravljanja gradskim prijevozom putnika su menadžer i računalni operateri.  S obzirom da postoje dvije vrste korisnika, možemo reći i da postoje dvije vrste korisničkih uloga: menadžer i računalni operater. Računalni operater će biti zadužen za vođenje poslovanja kolodvora te će imati mogućnosti prijave u sustav, unos podataka, prikaz izvješća, praćenje posljednje lokacije autobusa i evidentiranje ukrcavanja i iskrcavanja putnika. Menadžer će imati zadatak nadgledati vođenje poslovanja od strane računalnih operatera te će imati sve mogućnosti koje imaju zaposlenici uz dodatnu mogućnost kreiranja, brisanja te uređivanja korisničkih računa i prava pristupa. Zaposlenici i menadžer  posjeduju srednju razinu računalne i tehničke pismenosti.  
 
 ### &emsp;  2.4. Ograničenja
-Budući da se radi o više korisničkih uloga, biti će potrebna prijava u sustav radi njegova korištenja. Prijava u sustav je nužna radi sigurnosnih razloga te prikupljanja statističkih podataka od strane samog sustava. S obzirom da se radi o sustavu za upravljanje poslovanjem, softver neće biti javno dostupan za instalaciju, nego će se instalacijski paket nalaziti na menadžerovom računalu koji će po potrebi instalirati softver na željena računala. S obzirom na problemsku domenu i karakteristike rješenja, nije uočeno postojanje dodatnih ograničenja: ne radi se o sigurnosno kritičnoj domeni; interakcija s drugim sustavima nije izravna i ne utječe u značajnoj mjeri na razvoj samog softverskog rješenja; hardverske karakteristike današnjih računala su više nego dovoljne za rad sa softverom; zakonski i korporativni propisi i regulative ne utječu na razvoj sustava. Od izvođača se očekuje da razvoj softverskog rješenja Bus Station Supervisor bude u skladu sa dobrim praksama struke, međutim, naručitelj ne postavlja specifična ograničenja s obzirom na metodološki pristup, alate i tehnologiju izrade.
+Budući da se radi o više korisničkih uloga, biti će potrebna prijava u sustav radi njegova korištenja. Prijava u sustav je nužna radi sigurnosnih razloga te prikupljanja statističkih podataka od strane samog sustava. S obzirom da se radi o sustavu za upravljanje poslovanjem, softver neće biti javno dostupan za instalaciju, nego će se instalacijski paket nalaziti na menadžerovom računalu koji će po potrebi instalirati softver na željena računala. S obzirom na problemsku domenu i karakteristike rješenja, nije uočeno postojanje dodatnih ograničenja: ne radi se o sigurnosno kritičnoj domeni; interakcija s drugim sustavima nije izravna i ne utječe u značajnoj mjeri na razvoj samog softverskog rješenja; hardverske karakteristike današnjih računala su više nego dovoljne za rad sa softverom; zakonski i korporativni propisi i regulative ne utječu na razvoj sustava. Od izvođača se očekuje da razvoj softverskog rješenja Bus Sustav upravljanja gradskim prijevozom putnika bude u skladu sa dobrim praksama struke, međutim, naručitelj ne postavlja specifična ograničenja s obzirom na metodološki pristup, alate i tehnologiju izrade.
 
 ### &emsp; 2.5. Pretpostavke i ovisnosti
- Budući da su podaci o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima podložni promjenama te postoji mogućnost dodavanja nove kategorije podataka, tijekom razvoja softvera može se dogoditi promjena odnosno dodavanje novih zahtjeva. Osim toga, u vremenskom periodu izrade softverskog rješenja Bus Station Supervisor se ne očekuju takve izmjene u odabranoj tehnologiji ni promjene u zakonskoj regulativi kakve bi izazvale promjene na razini softverskih zahtjeva.  
+ Budući da su podaci o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima podložni promjenama te postoji mogućnost dodavanja nove kategorije podataka, tijekom razvoja softvera može se dogoditi promjena odnosno dodavanje novih zahtjeva. Osim toga, u vremenskom periodu izrade softverskog rješenja Bus Sustav upravljanja gradskim prijevozom putnika se ne očekuju takve izmjene u odabranoj tehnologiji ni promjene u zakonskoj regulativi kakve bi izazvale promjene na razini softverskih zahtjeva.  
 
 ### &emsp; 2.6 Ostalo
 Nema potrebe za elaboracijom dodatnih aspekata.
@@ -71,7 +71,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Identifikator | FZ-1 |
 |-|-|
 | Zahtjev | Sustav će omogućiti pristup samo autentificiranim korisnicima |
-| Obrazloženje | Bus Station Supervisor mora ograničiti pristup osjetljivim podacima(vozni park, vozni red, vozne linije i autobusne stanice) tako da ih samo ovlaštene osobe(menadžer i računalni operatori) smiju čitati, mijenjati i brisati. |
+| Obrazloženje | Sustav upravljanja gradskim prijevozom putnika mora ograničiti pristup osjetljivim podacima(vozni park, vozni red, vozne linije i autobusne stanice) tako da ih samo ovlaštene osobe(menadžer i računalni operatori) smiju čitati, mijenjati i brisati. |
 | Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom te omogućiti korisniku daljnji rad u sustavu. U slučaju unosa pogrešnih korisničkih podataka autentifikacija treba biti neuspješna te daljnji rad u sustavu biti nemoguć. |
 | Prioritet | 1 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
@@ -80,7 +80,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 |-|-|
 | Zahtjev | Sustav će omogućiti ručni unos podataka o voznom parku,  autobusnim stanicama, voznim linijama i voznom redu |
 | Obrazloženje | Prilikom uvođenja sustava potrebno je u sustav unijeti sve  važne podatke koji će omogućavati poslovanje kolodvora što uključuje definiranje vozila u voznom parku, autobusnih stanica, voznih linija i voznog reda. |
-| Način provjere | Nakon unosa potrebnih podataka, ti isti podaci trebaju biti trajno zapisani i vidljivi u Bus Station Supervisoru. |
+| Način provjere | Nakon unosa potrebnih podataka, ti isti podaci trebaju biti trajno zapisani i vidljivi u Sustavu upravljanja gradskim prijevozom putnika. |
 | Prioritet | 2 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
@@ -111,8 +111,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Identifikator | FZ-6 |
 |-|-|
 | Zahtjev | Sustav će omogućiti praćenje posljednje lokacije autobusa   |
-| Obrazloženje | Radi sigurnosnih i logističkih razloga zaposlenici moraju u svakom trenutku znati gdje se nalazi koji autobus. Preciznost lociranja treba biti razini stanice, odnosno sustav treba pratiti i zapisivati u kojem trenutku na kojoj autobusnoj stanici nalazio pojedini autobus. |
-| Način provjere | Podaci o posljednjoj lokaciji svakog autobusa trebaju biti trajno zapisani i vidljiva u Bus Station Supervisoru. |
+| Obrazloženje | Radi sigurnosnih i logističkih razloga zaposlenici moraju u svakom trenutku znati gdje se nalazi koji autobus. Preciznost lociranja treba biti razini stanice, odnosno sustav treba pratiti i zapisivati u kojem se trenutku na kojoj autobusnoj stanici nalazio pojedini autobus. |
+| Način provjere | Podaci o posljednjoj lokaciji svakog autobusa trebaju biti trajno zapisani i vidljiva u Sustavu upravljanja gradskim prijevozom putnika. |
 | Prioritet | 5 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
@@ -120,7 +120,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 |-|-|
 | Zahtjev | Sustav će omogućiti praćenje putnika koji ulaze i izlaze iz autobusa |
 | Obrazloženje | Radi izbjegavanja gužvi, prodaja karata će se vršiti na kiosku prije same vožnje autobusom te će se kupljenje karte moći skenirati na skeneru u autobusima. Skener će skenirati kartu i evidentirati putnika u autobusu putem komunikacije sa sustavom te zapisivanjem evidentiranih podataka u njegovu bazu podataka. Putnik će kartu ponovo skenirati prilikom izlaza iz autobusa kako bi se evidentirao izlazak. Time će se pratiti koji su putnici putovali kojim autobusom, koliko ih je bilo ukupno te koliko ih je bilo u svakom određenom trenutku vožnje.  |
-| Način provjere | Podaci o putnicima u svakom autobusu kod svake vožnje trebaju biti trajno zapisani i vidljivi u Bus Station Supervisoru. |
+| Način provjere | Podaci o putnicima u svakom autobusu kod svake vožnje trebaju biti trajno zapisani i vidljivi u Sustavu upravljanja gradskim prijevozom putnika. |
 | Prioritet | 5 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
@@ -128,7 +128,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 |-|-|
 | Zahtjev | Sustav će pratiti statističke podatke |
 | Obrazloženje | Osim prethodno unesenih podataka od strane zaposlenika sustav treba na temelju prethodno praćenih podataka o lokacijama autobusa te ukrcavanju i iskrcavanju putnika  sam generirati statističke podatke u svrhu praćenja i poboljšanja poslovanja kolodvora. Navedeni podaci trebaju uključivati: vozne linije sa najvećim i najmanjim zakašnjenjima, linije s najvećim brojem putnika, prosječno kašnjenje autobusa u odnosu na vozni red, prosječna iskorištenost kapaciteta autobusa i najčešće i najmanje korištene stanice od strane putnika. Sustav treba podatke pratiti svaki radni dan za svaku obavljenu vožnju na svakoj voznoj liniji.   |
-| Način provjere | Statistički podaci trebaju biti trajno zapisani i vidljivi u Bus Station Supervisoru. |
+| Način provjere | Statistički podaci trebaju biti trajno zapisani i vidljivi u Sustavu upravljanja gradskim prijevozom putnika. |
 | Prioritet | 4 |
 | Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
 
@@ -157,9 +157,9 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 # 4. NEFUNCKIONALNI ZAHTJEVI
 ### &emsp; 4.1 Izgled softvera
 
-**NZ-1** - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
-**NZ-2** - Sustav će pratiti formalan/korporativni stil grafičkog sučelja
-**NZ-3** - Sustav će koristiti plavu paletu boja. (radi konzistentnosti s brendiranjem poduzeća)
+**NZ-1** - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja <br>
+**NZ-2** - Sustav će pratiti formalan*korporativni stil grafičkog sučelja <br>
+**NZ-3** - Sustav će koristiti plavu paletu boja. (radi konzistentnosti s brendiranjem poduzeća) 
 
 ### &emsp; 4.2 Performanse softvera
 
