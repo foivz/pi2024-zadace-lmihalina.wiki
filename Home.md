@@ -1,7 +1,7 @@
- # Specifikacija softverskih zahtjeva za Bus Station Manager
+ # Specifikacija softverskih zahtjeva za Sustav upravljanja gradskim prijevozom putnika 
 
  ##### **Kolegij:** Programsko inženjerstvo  
- ##### **Akademska goidna:** 2023/24  
+ ##### **Akademska godina:** 2023/24  
  ##### **Autor:** Leonardo Mihalina  
  ##### **Datum:** 24.3.2024.  
 
@@ -62,6 +62,9 @@ Budući da se radi o više korisničkih uloga, biti će potrebna prijava u susta
 
 ### &emsp; 2.5. Pretpostavke i ovisnosti
  Budući da su podaci o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima podložni promjenama te postoji mogućnost dodavanja nove kategorije podataka, tijekom razvoja softvera može se dogoditi promjena odnosno dodavanje novih zahtjeva. Osim toga, u vremenskom periodu izrade softverskog rješenja Bus Station Supervisor se ne očekuju takve izmjene u odabranoj tehnologiji ni promjene u zakonskoj regulativi kakve bi izazvale promjene na razini softverskih zahtjeva.  
+
+### &emsp; 2.6 Ostalo
+Nema potrebe za elaboracijom dodatnih aspekata.
 
 # 3. SPECIFIČNI FUNCKIONALNI ZAHTJEVI
 
@@ -152,13 +155,23 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 * **FZ-9** - Sustav će omogućiti prikazivanje praćenih statističkih podataka.
 
 # 4. NEFUNCKIONALNI ZAHTJEVI
+### &emsp; 4.1 Izgled softvera
 
-NZ-1 Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
-NZ-2 Sustav će pratiti formalan/korporativni stil grafičkog sučelja
-NZ-3 Sustav će koristiti plavu paletu boja. (radi konzistentnosti s brendiranjem poduzeća)
-NZ-4 Sustav će samo računalnim operatorima i menadžerima omogućiti pristup.
-NZ-5 Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
-NZ-6 Sustav će biti dostupan 24 sata na dan 365 dana u godini. 
+**NZ-1** - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
+**NZ-2** - Sustav će pratiti formalan/korporativni stil grafičkog sučelja
+**NZ-3** - Sustav će koristiti plavu paletu boja. (radi konzistentnosti s brendiranjem poduzeća)
+
+### &emsp; 4.2 Performanse softvera
+
+**NZ-4** - Sustav će biti dostupan 24 sata na dan 365 dana u godini.
+ 
+### &emsp; 4.3 Izvođenje softvera i okruženje
+
+**NZ-5** - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+
+### &emsp; 4.2 Sigurnost i privatnost
+
+**NZ-6** - Sustav će samo računalnim operatorima i menadžerima omogućiti pristup.
 
 # 5. SKICE ZASLONA
 ### &emsp;  5.1 Skica zaslona za prijavu u sustav
