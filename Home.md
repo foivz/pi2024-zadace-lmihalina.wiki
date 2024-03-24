@@ -45,3 +45,96 @@ Budući da se radi o više korisničkih uloga, biti će potrebna prijava u susta
 
 ### &emsp; 2.5. Pretpostavke i ovisnosti
  Budući da su podaci o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima podložni promjenama te postoji mogućnost dodavanja nove kategorije podataka, tijekom razvoja softvera može se dogoditi promjena odnosno dodavanje novih zahtjeva. Osim toga, u vremenskom periodu izrade softverskog rješenja Bus Station Supervisor se ne očekuju takve izmjene u odabranoj tehnologiji ni promjene u zakonskoj regulativi kakve bi izazvale promjene na razini softverskih zahtjeva.  
+
+# 3. SPECIFIČNI FUNCKIONALNI ZAHTJEVI
+
+| Identifikator | FZ-1 |
+|-|-|
+| Zahtjev | Sustav će omogućiti pristup samo autentificiranim korisnicima |
+| Obrazloženje | Bus Station Supervisor mora ograničiti pristup osjetljivim podacima(vozni park, vozni red, vozne linije i autobusne stanice) tako da ih samo ovlaštene osobe(menadžer i računalni operatori) smiju čitati, mijenjati i brisati. |
+| Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom te omogućiti korisniku daljnji rad u sustavu. U slučaju unosa pogrešnih korisničkih podataka autentifikacija treba biti neuspješna te daljnji rad u sustavu biti nemoguć. |
+| Prioritet | 1 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-2 |
+|-|-|
+| Zahtjev | Sustav će omogućiti ručni unos podataka o voznom parku,  autobusnim stanicama, voznim linijama i voznom redu |
+| Obrazloženje | Prilikom uvođenja sustava potrebno je u sustav unijeti sve  važne podatke koji će omogućavati poslovanje kolodvora što uključuje definiranje vozila u voznom parku, autobusnih stanica, voznih linija i voznog reda. |
+| Način provjere | Nakon unosa potrebnih podataka, ti isti podaci trebaju biti trajno zapisani i vidljivi u Bus Station Supervisoru. |
+| Prioritet | 2 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-3 |
+|-|-|
+| Zahtjev | Sustav će omogućiti uređivanje unesenih podataka |
+| Obrazloženje | S obzirom da se vozni redovi, vozne linije i ostali prethodno navedeni podaci mogu mijenjati, potrebno je omogućiti unos novih i  mijenjanje postojećih podataka potrebnih za vođenje  poslovanja kolodvora. |
+| Način provjere | Promjene nastale unosom novih, uklanjanjem i uređivanjem postojećih podataka trajno su zapisane i vidljive u sustavu. |
+| Prioritet | 2 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-4 |
+|-|-|
+| Zahtjev | Sustav će omogućiti prikaz unesenih podataka  |
+| Obrazloženje | Zaposlenici kolodvora moraju  svakom trenutku vidjeti autobuse koji se nalaze u voznom parku, autobusne stanice, vozne redove i vozne linije koji su prethodno uneseni u sustav radi vođenja poslovanja kolodvora. |
+| Način provjere | Svi podaci trebaju biti vidljivi zaposlenicima. |
+| Prioritet | 2 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-5 |
+|-|-|
+| Zahtjev | Sustav će omogućiti izradu izvještaja s odabranim podacima   |
+| Obrazloženje | S obzirom da zaposlenici često raspravljaju o linijama i voznom redu autobusa,  sustav treba nuditi mogućnost odabira željenih podataka koje će promatrati te izrade izvještaja s odabranim podacima u pdf formatu. |
+| Način provjere | Generiran je pdf dokument sa željenim podacima. |
+| Prioritet | 3 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-6 |
+|-|-|
+| Zahtjev | Sustav će omogućiti praćenje posljednje lokacije autobusa   |
+| Obrazloženje | Radi sigurnosnih i logističkih razloga zaposlenici moraju u svakom trenutku znati gdje se nalazi koji autobus. Preciznost lociranja treba biti razini stanice, odnosno sustav treba pratiti i zapisivati u kojem trenutku na kojoj autobusnoj stanici nalazio pojedini autobus. |
+| Način provjere | Podaci o posljednjoj lokaciji svakog autobusa trebaju biti trajno zapisani i vidljiva u Bus Station Supervisoru. |
+| Prioritet | 5 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-7 |
+|-|-|
+| Zahtjev | Sustav će omogućiti praćenje putnika koji ulaze i izlaze iz autobusa |
+| Obrazloženje | Radi izbjegavanja gužvi, prodaja karata će se vršiti na kiosku prije same vožnje autobusom te će se kupljenje karte moći skenirati na skeneru u autobusima. Skener će skenirati kartu i evidentirati putnika u autobusu putem komunikacije sa sustavom te zapisivanjem evidentiranih podataka u njegovu bazu podataka. Putnik će kartu ponovo skenirati prilikom izlaza iz autobusa kako bi se evidentirao izlazak. Time će se pratiti koji su putnici putovali kojim autobusom, koliko ih je bilo ukupno te koliko ih je bilo u svakom određenom trenutku vožnje.  |
+| Način provjere | Podaci o putnicima u svakom autobusu kod svake vožnje trebaju biti trajno zapisani i vidljivi u Bus Station Supervisoru. |
+| Prioritet | 5 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-8 |
+|-|-|
+| Zahtjev | Sustav će pratiti statističke podatke |
+| Obrazloženje | Osim prethodno unesenih podataka od strane zaposlenika sustav treba na temelju prethodno praćenih podataka o lokacijama autobusa te ukrcavanju i iskrcavanju putnika  sam generirati statističke podatke u svrhu praćenja i poboljšanja poslovanja kolodvora. Navedeni podaci trebaju uključivati: vozne linije sa najvećim i najmanjim zakašnjenjima, linije s najvećim brojem putnika, prosječno kašnjenje autobusa u odnosu na vozni red, prosječna iskorištenost kapaciteta autobusa i najčešće i najmanje korištene stanice od strane putnika. Sustav treba podatke pratiti svaki radni dan za svaku obavljenu vožnju na svakoj voznoj liniji.   |
+| Način provjere | Statistički podaci trebaju biti trajno zapisani i vidljivi u Bus Station Supervisoru. |
+| Prioritet | 4 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+| Identifikator | FZ-9 |
+|-|-|
+| Zahtjev | Sustav će omogućiti prikazivanje praćenih statističkih podataka. |
+| Obrazloženje | Sve podatke koje je sustav unio u bazu podataka treba na organiziran način prikazati zaposlenicima. Sustav će prikazivati generirane podatke pomoću izvještaja u pdf formatu.   |
+| Način provjere | Generiran je pdf dokument sa statističkim podacima. |
+| Prioritet | 4 |
+| Izvor | Zaposlenici Autobusnog kolodvora Varaždin |
+
+### &emsp; 3.1. Dinamika realizacije zahtjeva 
+U inicijalnoj verziji softvera biti će realizirani samo zahtjevi s najvećim prioritetom: To uključuje: 
+FZ1 - Sustav će omogućiti pristup samo autentificiranim korisnicima
+FZ2 - Sustav će omogućiti ručni unos podataka o voznom parku,  autobusnim stanicama,voznim linijama i voznom redu
+FZ3 - Sustav će omogućiti uređivanje unesenih podataka
+FZ 4 - Sustav će omogućiti prikaz unesenih podataka 
+FZ5 - Sustav će omogućiti izradu izvještaja s odabranim podacima 
+
+U narednim verzijama planirana je realizacija ostalih zahtjeva:
+
+# 4. NEFUNCKIONALNI ZAHTJEVI
+
+NZ-1 Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
+NZ-2 Sustav će pratiti formalan/korporativni stil grafičkog sučelja
+NZ-3 Sustav će koristiti plavu paletu boja. (radi konzistentnosti s brendiranjem poduzeća)
+NZ-4 Sustav će samo računalnim operatorima i menadžerima omogućiti pristup.
+NZ-5 Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+NZ-6 Sustav će biti dostupan 24 sata na dan 365 dana u godini. 
