@@ -165,12 +165,15 @@ NZ-6 Sustav će biti dostupan 24 sata na dan 365 dana u godini.
 [![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/1bf69622-40a1-4758-bfd1-054fee7ff20b)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/1bf69622-40a1-4758-bfd1-054fee7ff20b)
 
 ### &emsp;  5.2 Skica zaslona za prikaz voznog parka
-[![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/92a3452c-9d37-4e5a-933d-341e927f7d5b)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/92a3452c-9d37-4e5a-933d-341e927f7d5b)
+
 ### &emsp;  5.3 Skica zaslona za prikaz voznih linija
+[![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/92a3452c-9d37-4e5a-933d-341e927f7d5b)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/92a3452c-9d37-4e5a-933d-341e927f7d5b)
 
 ### &emsp;  5.4 Skica zaslona za prikaz detalja vozne linije 1
 
+
 ### &emsp;  5.5 Skica zaslona za uređivanje voznih linija
+[![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/2680b778-dd28-48ae-86b1-56357a4f1323)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/2680b778-dd28-48ae-86b1-56357a4f1323)
 
 ### &emsp;  5.6 Skica zaslona za prikaz svih provedenih vožnji 
 [![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/aeb6d11e-5ae0-41de-ae3f-bd63db8a53b2)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/aeb6d11e-5ae0-41de-ae3f-bd63db8a53b2)
