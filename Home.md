@@ -173,3 +173,4 @@ NZ-6 Sustav će biti dostupan 24 sata na dan 365 dana u godini.
 ### &emsp;  5.5 Skica zaslona za uređivanje voznih linija
 
 ### &emsp;  5.6 Skica zaslona za prikaz svih provedenih vožnji 
+[![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/aeb6d11e-5ae0-41de-ae3f-bd63db8a53b2)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/aeb6d11e-5ae0-41de-ae3f-bd63db8a53b2)
