@@ -162,6 +162,7 @@ NZ-6 Sustav će biti dostupan 24 sata na dan 365 dana u godini.
 
 # 5. SKICE ZASLONA
 ### &emsp;  5.1 Skica zaslona za prijavu u sustav
+[![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/1bf69622-40a1-4758-bfd1-054fee7ff20b)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/1bf69622-40a1-4758-bfd1-054fee7ff20b)
 
 ### &emsp;  5.2 Skica zaslona za prikaz voznog parka
 [![image](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/92a3452c-9d37-4e5a-933d-341e927f7d5b)](https://github.com/foivz/pi2024-zadace-lmihalina/assets/162357694/92a3452c-9d37-4e5a-933d-341e927f7d5b)
